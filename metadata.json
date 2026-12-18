@@ -1,0 +1,8 @@
+{
+  "name": "Remix 3D Toyuq Parkuru",
+  "description": "3D Toyuq kimi həyəcanverici parkur səviyyələrini keçin, qanad çırparaq süzün və qızıl dənələri toplayın.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
